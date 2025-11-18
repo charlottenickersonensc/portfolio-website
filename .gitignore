@@ -1,0 +1,10 @@
+# macOS cruft
+.DS_Store
+
+# Node artefacts
+node_modules/
+npm-debug.log
+
+# Logs
+logs/
+*.log
