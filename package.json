@@ -3,6 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start": "node server.js"
+    "start": "serve docs",
+    "start:node": "node server.js"
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
   }
 }

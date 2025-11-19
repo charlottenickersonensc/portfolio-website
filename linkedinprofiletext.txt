@@ -1,0 +1,212 @@
+AboutAbout
+GitHub: https://github.com/charlottenickersonensc
+Google Scholar: https://scholar.google.com/citations?user=CKcAbp4AAAAJ&hl=fr&authuser=2
+
+My journey began in a Harvard lab, building soft robots inspired by nature. That experience sparked a lifelong obsession: how can machines feel less like machines?
+
+As a Creative Technologist and Interaction Designer, I combine the hard skills of engineering with the soft skills of user-centered design. I build systems that learn from, respond to, and enhance human experiences. For me, data is a design material, and the best innovations emerge when analytical rigor meets empathy.
+
+I live by the principle that “design is how it works” and aim to be serious without taking myself too seriously. My core values are benevolence, tenacity, and lifelong learning.
+
+Currently, I’m exploring the frontiers of Extended Reality (XR) and IoT to create smarter, more responsive environments. Outside work, you’ll find me on long hikes, bike tours, or volunteering where needed.GitHub: https://github.com/charlottenickersonensc Google Scholar: https://scholar.google.com/citations?user=CKcAbp4AAAAJ&hl=fr&authuser=2 My journey began in a Harvard lab, building soft robots inspired by nature. That experience sparked a lifelong obsession: how can machines feel less like machines? As a Creative Technologist and Interaction Designer, I combine the hard skills of engineering with the soft skills of user-centered design. I build systems that learn from, respond to, and enhance human experiences. For me, data is a design material, and the best innovations emerge when analytical rigor meets empathy. I live by the principle that “design is how it works” and aim to be serious without taking myself too seriously. My core values are benevolence, tenacity, and lifelong learning. Currently, I’m exploring the frontiers of Extended Reality (XR) and IoT to create smarter, more responsive environments. Outside work, you’ll find me on long hikes, bike tours, or volunteering where needed.
+ActivityActivity
+309 followers309 followers
+
+Create a post
+Loaded 2 Comments posts
+Charlotte Nickerson commented on a post • 8mo8mo
+So excited to see that you're back for a second edition Nicola Williams! Hoping it's a wild success! 🌶️🌶️🌶️
+So excited to see that you're back for a second edition Nicola Williams! Hoping it's a wild success! 🌶️🌶️🌶️
+Charlotte Nickerson commented on a post • 10mo10mo
+I'm thrilled to be working with you all this year! See you on Friday!
+I'm thrilled to be working with you all this year! See you on Friday!
+Show all comments
+ExperienceExperience
+
+IO Health logo
+Deep Learning and Software Development Intern
+Deep Learning and Software Development Intern
+io Health · Internshipio Health · Internship
+2025 - 2025 · Less than a year2025 to 2025 · Less than a year
+During my internship at io Health, a startup developing lightweight machine learning software to help clinicians complete patient questionnaires more efficiently, I worked across the full stack—from data engineering to model deployment to user-facing applications. These questionnaires are long but essential: they determine patients’ functional scores, which directly influence Medicare resource allocation. Clinicians face high time pressure, turnover, and limited support, making accurate data entry challenging. io Health’s software predicts likely answers and visually guides clinicians to streamline the process, blending technical optimization with human-centered design.
+
+Key Contributions & Projects:
+➜ Designed and implemented end-to-end deep learning pipelines optimized for extremely resource-constrained devices (Android tablets), including data preprocessing, multilayer neural network development, and local model deployment.
+➜ Built real-time user-facing applications running these models, balancing performance and usability on low-resource systems.
+➜ Developed web and interface projects, including an ROI calculator, iteratively refined through user testing to translate complex health insurance concepts into intuitive, actionable designs.
+
+Key Lessons:
+➜ Learned that technology is only as effective as its user experience—even the most sophisticated model fails if users cannot interact with it intuitively.
+➜ Developed a mindset of designing for constraints, whether device limitations, time pressure, or user cognitive load, emphasizing simplicity and clarity in interface design.
+
+Technical Skills Developed:
+➜ Machine Learning & Data Analysis: Python (Pandas, NumPy, Matplotlib, scikit-learn), predictive modeling, cross-validation, clustering analysis, performance evaluation
+➜ Full-Stack Development: Backend (Flask, Node.js/TypeScript), Frontend (React, advanced CSS animations), MongoDB integration
+➜ Deployment & Infrastructure: AWS deployment, CI/CD pipelinesDuring my internship at io Health, a startup developing lightweight machine learning software to help clinicians complete patient questionnaires more efficiently, I worked across the full stack—from data engineering to model deployment to user-facing applications. These questionnaires are long but essential: they determine patients’ functional scores, which directly influence Medicare resource allocation. Clinicians face high time pressure, turnover, and limited support, making accurate data entry challenging. io Health’s software predicts likely answers and visually guides clinicians to streamline the process, blending technical optimization with human-centered design. Key Contributions & Projects: ➜ Designed and implemented end-to-end deep learning pipelines optimized for extremely resource-constrained devices (Android tablets), including data preprocessing, multilayer neural network development, and local model deployment. ➜ Built real-time user-facing applications running these models, balancing performance and usability on low-resource systems. ➜ Developed web and interface projects, including an ROI calculator, iteratively refined through user testing to translate complex health insurance concepts into intuitive, actionable designs. Key Lessons: ➜ Learned that technology is only as effective as its user experience—even the most sophisticated model fails if users cannot interact with it intuitively. ➜ Developed a mindset of designing for constraints, whether device limitations, time pressure, or user cognitive load, emphasizing simplicity and clarity in interface design. Technical Skills Developed: ➜ Machine Learning & Data Analysis: Python (Pandas, NumPy, Matplotlib, scikit-learn), predictive modeling, cross-validation, clustering analysis, performance evaluation ➜ Full-Stack Development: Backend (Flask, Node.js/TypeScript), Frontend (React, advanced CSS animations), MongoDB integration ➜ Deployment & Infrastructure: AWS deployment, CI/CD pipelines
+User Experience (UX), User Interface Design and +3 skills
+Simple Fractal logo
+Data Science Intern
+Data Science Intern
+Simple Fractal · InternshipSimple Fractal · Internship
+2024 - 2024 · Less than a year2024 to 2024 · Less than a year
+At Simple Fractal, a firm advocating for Robotic Process Automation (RPA) in healthcare and therapeutic settings, I helped tackle a pressing challenge: administrative automation in these sectors lags behind other industries, limiting efficiency, staff capacity, and patient experience. My role combined data analysis, technical implementation, and strategic communication to demonstrate RPA’s value and make adoption tangible for healthcare organizations.
+
+Key Contributions & Projects:
+➜ Designed data pipelines and interactive dashboards using Python (Pandas) and React, uncovering insights on the operational and financial impact of RPA in healthcare.
+➜ Automated repetitive administrative tasks with JavaScript and Google Apps Script,.
+➜ Authored widely distributed white papers, case studies, and data-driven communication materials, directly influencing Simple Fractal’s pricing strategy and go-to-market positioning. My ROI calculator and white papers remain featured on the company website, reflecting the lasting impact of my work.
+➜ Applied a user-centered approach throughout: dashboards and automation tools were designed to be intuitive for non-technical staff, translating complex data into actionable insights.
+
+Key Lessons
+➜ Learned that designing for adoption is as critical as technical performance—automation succeeds only when it aligns with user workflows and cognitive load.
+➜ Developed skills in visual storytelling and persuasive communication, turning complex operational metrics into compelling, actionable narratives for decision-makers.
+➜ Gained experience bridging technical development, data science, and business strategy, emphasizing that effective RPA solutions must balance efficiency, usability, and organizational impact.
+
+Technical Skills Developed:
+➜ Python (Pandas), R, React, JavaScript, Google Apps Script
+➜ Dashboard and data visualization design
+➜ ROI modeling, case study authorship, and data-driven strategic recommendationsAt Simple Fractal, a firm advocating for Robotic Process Automation (RPA) in healthcare and therapeutic settings, I helped tackle a pressing challenge: administrative automation in these sectors lags behind other industries, limiting efficiency, staff capacity, and patient experience. My role combined data analysis, technical implementation, and strategic communication to demonstrate RPA’s value and make adoption tangible for healthcare organizations. Key Contributions & Projects: ➜ Designed data pipelines and interactive dashboards using Python (Pandas) and React, uncovering insights on the operational and financial impact of RPA in healthcare. ➜ Automated repetitive administrative tasks with JavaScript and Google Apps Script,. ➜ Authored widely distributed white papers, case studies, and data-driven communication materials, directly influencing Simple Fractal’s pricing strategy and go-to-market positioning. My ROI calculator and white papers remain featured on the company website, reflecting the lasting impact of my work. ➜ Applied a user-centered approach throughout: dashboards and automation tools were designed to be intuitive for non-technical staff, translating complex data into actionable insights. Key Lessons ➜ Learned that designing for adoption is as critical as technical performance—automation succeeds only when it aligns with user workflows and cognitive load. ➜ Developed skills in visual storytelling and persuasive communication, turning complex operational metrics into compelling, actionable narratives for decision-makers. ➜ Gained experience bridging technical development, data science, and business strategy, emphasizing that effective RPA solutions must balance efficiency, usability, and organizational impact. Technical Skills Developed: ➜ Python (Pandas), R, React, JavaScript, Google Apps Script ➜ Dashboard and data visualization design ➜ ROI modeling, case study authorship, and data-driven strategic recommendations
+Python (Programming Language), Data Analysis and +1 skill
+Harvard University logo
+Research Assistant
+Research Assistant
+Harvard UniversityHarvard University
+2019 - 2024 · 5 yrs2019 to 2024 · 5 yrs
+At Harvard, I combined research in modular soft robotics with hands-on teaching and prototyping instruction, exploring how design, materials, and technology intersect to create functional, adaptable systems.
+
+Key Contributions & Projects:
+➜ Modular Soft Robots: Designed and fabricated novel “porous” soft robot molds—robots with integrated holes—using CAD modeling, 3D printing, and precision tolerance engineering. Connected electronics and rigorously tested prototypes for strength and functionality, optimizing for lightweight yet robust modular structures suitable for space applications.
+➜ Developed fully modular systems enabling custom robot shapes, balancing material efficiency with mechanical performance.
+➜ FabLab Instruction: Taught students to use 3D printers, laser cutters, woodworking tools, and design software (Photoshop, Illustrator), emphasizing design thinking and rapid prototyping workflows. Guided learners on both technical skills and creative problem-solving.
+➜ Maintained lab and fabrication equipment, ensuring smooth operation for research and teaching projects.
+
+Key Lessons:
+➜ Learned to integrate technical precision with human-centered design, creating systems that are functional, adaptable, and intuitive to use.
+➜ Gained deep understanding of iterative prototyping and testing, translating conceptual designs into reliable physical artifacts.
+➜ Developed skills in teaching complex technical processes to diverse learners, fostering clarity, creativity, and experimentation.
+
+Technical Skills Developed:
+➜ CAD modeling, 3D printing, laser cutting, woodworking, electronics integration
+➜ Rapid prototyping, tolerance design, material optimization
+➜ Instruction and mentoring in design thinking and fabricationAt Harvard, I combined research in modular soft robotics with hands-on teaching and prototyping instruction, exploring how design, materials, and technology intersect to create functional, adaptable systems. Key Contributions & Projects: ➜ Modular Soft Robots: Designed and fabricated novel “porous” soft robot molds—robots with integrated holes—using CAD modeling, 3D printing, and precision tolerance engineering. Connected electronics and rigorously tested prototypes for strength and functionality, optimizing for lightweight yet robust modular structures suitable for space applications. ➜ Developed fully modular systems enabling custom robot shapes, balancing material efficiency with mechanical performance. ➜ FabLab Instruction: Taught students to use 3D printers, laser cutters, woodworking tools, and design software (Photoshop, Illustrator), emphasizing design thinking and rapid prototyping workflows. Guided learners on both technical skills and creative problem-solving. ➜ Maintained lab and fabrication equipment, ensuring smooth operation for research and teaching projects. Key Lessons: ➜ Learned to integrate technical precision with human-centered design, creating systems that are functional, adaptable, and intuitive to use. ➜ Gained deep understanding of iterative prototyping and testing, translating conceptual designs into reliable physical artifacts. ➜ Developed skills in teaching complex technical processes to diverse learners, fostering clarity, creativity, and experimentation. Technical Skills Developed: ➜ CAD modeling, 3D printing, laser cutting, woodworking, electronics integration ➜ Rapid prototyping, tolerance design, material optimization ➜ Instruction and mentoring in design thinking and fabrication
+Computer-Aided Design (CAD), Robotics and +1 skill
+Cactus logo
+User Research Intern
+User Research Intern
+Cactus · InternshipCactus · Internship
+2021 - 2021 · Less than a year2021 to 2021 · Less than a year
+RemoteRemote
+During my time at Cactus, a firm transitioning from architecture and digital experiences to an innovation-focused venture studio, I contributed to early projects tackling pressing societal challenges, including the loneliness epidemic among older adults. My work combined user research, design strategy, and creative communication to explore how physical and digital spaces can foster social connection.
+
+Key Contributions & Projects:
+➜ Conducted user interviews and ethnographic research to understand the lived experiences of elderly populations, uncovering opportunities for designing environments—both physical and digital—that reduce isolation.
+➜ Synthesized insights into actionable design strategies and comprehensive reports, informing project directions and future interventions.
+➜ Contributed to brand strategy, graphic design, and UI exploration, supporting the firm’s transition toward a venture studio model and helping translate research insights into compelling visual and digital experiences.
+➜ Collaborated across disciplines—architecture, digital design, and strategy—to develop holistic solutions that blend user needs with creative vision.
+
+Key Lessons:
+➜ Learned to design empathy-driven solutions that balance user needs, business goals, and aesthetic experience.
+➜ Gained experience translating qualitative research into tangible design interventions, from physical environments to digital interfaces.
+➜ Developed cross-disciplinary skills in brand communication, UI design, and user-centered strategy, understanding how design shapes perception and engagement.
+
+Skills Developed:
+User research, ethnography, interview synthesis, design strategy, UI/UX design, graphic design, cross-disciplinary collaboration
+
+
+PromptBird
+PromptBird
+Sep 2025 - PresentSep 2025 - Present
+A friendly, utterly adorable Markdown-based prompt management system inspired by my love of penguins and the desperate need for a robust prompt iteration system in software engineering. I built it to make experimenting, versioning, and organizing prompts fun and frictionless. Along the way, I got deep into fullstack, Markdown parsing, file I/O, version control workflows (Git), and designing a minimal yet flexible CLI/UX that could scale with complex prompt experiments.
+A friendly, utterly adorable Markdown-based prompt management system inspired by my love of penguins and the desperate need for a robust prompt iteration system in software engineering. I built it to make experimenting, versioning, and organizing prompts fun and frictionless. Along the way, I got deep into fullstack, Markdown parsing, file I/O, version control workflows (Git), and designing a minimal yet flexible CLI/UX that could scale with complex prompt experiments.
+Skills: User Experience (UX) · Graphic Design · Web Development
+Skills: User Experience (UX) · Graphic Design · Web Development
+
+promptbirdnov2025interface.pngpromptbirdnov2025interface.png
+screenshot of the current interfacescreenshot of the current interface
+
+GitHub - charlottenickersonensc/PromptBirdAppGitHub - charlottenickersonensc/PromptBirdApp
+DealBird
+DealBird
+Aug 2025 - PresentAug 2025 - Present
+My startup: an AR system in Unity using OpenCV and Python to analyze body language and guide socially anxious users. It runs on lightweight embedded devices and gives real-time visual feedback. This project required computer vision, image processing, machine learning for pose estimation, real-time rendering in Unity, AR UI design, C# scripting, and embedded hardware optimization. I learned how to make a system responsive under strict hardware constraints while still feeling fluid and supportive for the user.
+My startup: an AR system in Unity using OpenCV and Python to analyze body language and guide socially anxious users. It runs on lightweight embedded devices and gives real-time visual feedback. This project required computer vision, image processing, machine learning for pose estimation, real-time rendering in Unity, AR UI design, C# scripting, and embedded hardware optimization. I learned how to make a system responsive under strict hardware constraints while still feeling fluid and supportive for the user.
+Skills: Software Development · User Interface Design · Artificial Intelligence (AI) · Augmented Reality (AR)
+Skills: Software Development · User Interface Design · Artificial Intelligence (AI) · Augmented Reality (AR)
+
+interface5.pnginterface5.png
+
+interface4.pnginterface4.png
+
+interface3.pnginterface3.png
+Show all 6 media
+Scout: Biomimetic Mars Expedition Rover
+Scout: Biomimetic Mars Expedition Rover
+Jun 2025 - PresentJun 2025 - Present
+A biomimetic Mars rover designed to make space engineering, AI, and math tangible for the public (~20,000 people). I worked on mechanical design, robotics, sensor integration, AI pathfinding, and control systems, along with modular prototyping and user-facing interaction design. I had to think about physical durability, realistic biomimetic movement, and how to make complex engineering principles accessible to a wide audience.
+A biomimetic Mars rover designed to make space engineering, AI, and math tangible for the public (~20,000 people). I worked on mechanical design, robotics, sensor integration, AI pathfinding, and control systems, along with modular prototyping and user-facing interaction design. I had to think about physical durability, realistic biomimetic movement, and how to make complex engineering principles accessible to a wide audience.
+Skills: Computer-Aided Design (CAD) · Interaction Design · Robotics · Augmented Reality (AR)
+Skills: Computer-Aided Design (CAD) · Interaction Design · Robotics · Augmented Reality (AR)
+
+Scout_Isometric.pngScout_Isometric.png
+CAD of robotCAD of robot
+
+Exhibition PlanExhibition Plan
+Plan for the exhibition at Château La CostePlan for the exhibition at Château La Coste
+Mockup of XR interfaceMockup of XR interface
+SecondSense
+SecondSense
+Nov 2024 - Jul 2025Nov 2024 - Jul 2025
+I built v1.0 and v2.0 of the full-stack app, serving as the sole engineer and UX designer. This involved front-end development (React), backend APIs (Node.js), database design, ML integration, UX/UI prototyping, and deployment pipelines. I learned how to juggle multiple roles—engineering, design, and product thinking—while iterating rapidly and keeping the user experience at the center.
+I built v1.0 and v2.0 of the full-stack app, serving as the sole engineer and UX designer. This involved front-end development (React), backend APIs (Node.js), database design, ML integration, UX/UI prototyping, and deployment pipelines. I learned how to juggle multiple roles—engineering, design, and product thinking—while iterating rapidly and keeping the user experience at the center.
+Skills: Software Development · Mobile Applications · User Experience (UX) · Machine Learning
+Skills: Software Development · Mobile Applications · User Experience (UX) · Machine Learning
+Project WebsiteProject Website
+TagadaBox
+TagadaBox
+Sep 2024 - Dec 2024Sep 2024 - Dec 2024
+An educational robot combining Raspberry Pi, MicroPython, servos, RFID, camera, and 3D-printed parts. I coded in C++ and Python, designing electronics and interactive logic for playful educational experiences. Skills gained included embedded programming, robotics, hardware-software integration, sensor feedback loops, and rapid prototyping with CAD/3D printing (Fusion 360).
+An educational robot combining Raspberry Pi, MicroPython, servos, RFID, camera, and 3D-printed parts. I coded in C++ and Python, designing electronics and interactive logic for playful educational experiences. Skills gained included embedded programming, robotics, hardware-software integration, sensor feedback loops, and rapid prototyping with CAD/3D printing (Fusion 360).
+Skills: Computer-Aided Design (CAD) · Web Development · Robotics · User Experience (UX)
+Skills: Computer-Aided Design (CAD) · Web Development · Robotics · User Experience (UX)
+Mobile InterfaceMobile Interface
+an adorable mobile interface with delicious falling strawberries aplenty!an adorable mobile interface with delicious falling strawberries aplenty!
+
+Photo of the robot!Photo of the robot!
+Moodii
+Moodii
+Jun 2020 - Jun 2020Jun 2020 - Jun 2020
+An IoT system with sensors that adapts light, sound, and ambiance to the user’s mood. I worked on sensor integration, real-time environmental feedback, microcontroller programming, wireless protocols, and human-centered design for subtle environmental cues. This project taught me how to translate qualitative user needs into quantitative sensing and responsive systems.
+An IoT system with sensors that adapts light, sound, and ambiance to the user’s mood. I worked on sensor integration, real-time environmental feedback, microcontroller programming, wireless protocols, and human-centered design for subtle environmental cues. This project taught me how to translate qualitative user needs into quantitative sensing and responsive systems.
+Skills: Internet of Things (IoT) · Interaction Design · Hardware
+Skills: Internet of Things (IoT) · Interaction Design · Hardware
+AR Hypercube Simulator
+AR Hypercube Simulator
+Apr 2019 - Apr 2019Apr 2019 - Apr 2019
+A Unity/C# AR app that lets people walk on and explore a tesseract. I worked on 3D modeling, AR physics, C# scripting, spatial reasoning algorithms, and interactive UX for non-Euclidean geometry, merging abstract mathematics with tangible experience. I learned how to make extremely complex spatial concepts intuitive and engaging.
+A Unity/C# AR app that lets people walk on and explore a tesseract. I worked on 3D modeling, AR physics, C# scripting, spatial reasoning algorithms, and interactive UX for non-Euclidean geometry, merging abstract mathematics with tangible experience. I learned how to make extremely complex spatial concepts intuitive and engaging.
+Skills: Unity · Augmented Reality (AR) · Interaction Design
+
+RecommendationsRecommendations
+
+ReceivedReceived
+GivenGiven
+Caroline Watson
+Caroline Watson
+Caroline Watson
+· 1stFirst degree connection
+Bold thinking and acting to rebuild our world | Empowering the potential of the world's current and future leaders | China and the Emerging World | WEF Young Global Leader | RSA Fellow | Waldzell Architect of the FutureBold thinking and acting to rebuild our world | Empowering the potential of the world's current and future leaders | China and the Emerging World | WEF Young Global Leader | RSA Fellow | Waldzell Architect of the Future
+November 18, 2025, Caroline was Charlotte’s clientNovember 18, 2025, Caroline was Charlotte’s client
+Charlotte did an incredible job in really taking the time to listen and learn about the vision and mission behind our work, in order to distill key elements of the narrative and build a communications plan around our ‘action summit’ programme with creativity and leadership. Given our focus on bringing tangible change through focused retreats, it was important for us to have extreme clarity around our goals AND have a data-driven approach to measuring impact. Charlotte was thus able to use her superior design and data skills in both the ‘soft’ side of communications and marketing, as well as the ‘harder’ more data driven aspects of the work. She was not flustered with the need to work through the inevitable chaos of the creative process and brought a quiet confidence, clarity and order in marrying the big picture vision with the needed detail. Endlessly curious and with strong problem-solving skills, she really understood what our users would need and was able to adapt to our specific contexts, responding to feedback quickly and efficiently. She has that rare gift of being able to combine analytical skills with strong listening skills and empathetic leadership and was able to get the job done in an intentional and deeply thought-out way. I would highly recommend Charlotte for significant work that blends high-level design with superior skills in data and analytical thinking.Charlotte did an incredible job in really taking the time to listen and learn about the vision and mission behind our work, in order to distill key elements of the narrative and build a communications plan around our ‘action summit’ programme with creativity and leadership. Given our focus on bringing tangible change through focused retreats, it was important for us to have extreme clarity around our goals AND have a data-driven approach to measuring impact. Charlotte was thus able to use her superior design and data skills in both the ‘soft’ side of communications and marketing, as well as the ‘harder’ more data driven aspects of the work. She was not flustered with the need to work through the inevitable chaos of the creative process and brought a quiet confidence, clarity and order in marrying the big picture vision with the needed detail. Endlessly curious and with strong problem-solving skills, she really understood what our users would need and was able to adapt to our specific contexts, responding to feedback quickly and efficiently. She has that rare gift of being able to combine analytical skills with strong listening skills and empathetic leadership and was able to get the job done in an intentional and deeply thought-out way. I would highly recommend Charlotte for significant work that blends high-level design with superior skills in data and analytical thinking.…see more
+PublicationsPublications
+Google Scholar Profile
+Google Scholar Profile
+Show publication
+I have a mixture of publications, many of which come from my leave of absence from Harvard (when I lived in Colombia to learn salsa dancing!). I have a current h-index of 18.
+
+LanguagesLanguages
+English
+English
+Native or bilingual proficiencyNative or bilingual proficiency
+French
+French
+Full professional proficiency
